@@ -1,1 +1,0 @@
-# Azure-Tutorial-For-Beginners
